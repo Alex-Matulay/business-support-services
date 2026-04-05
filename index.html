@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Business Support Services - Profesionálne účtovnícke služby pre váš biznis. Vedenie účtovníctva, daňové poradenstvo, mzdová agenda.">
+    <title>Business Support Services | Účtovníctvo a poradenstvo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#uvod" class="header__logo">
+                <svg class="header__logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="8" fill="#1a365d"/>
+                    <path d="M10 28V12h6c1.5 0 2.7.4 3.6 1.2.9.8 1.4 1.9 1.4 3.3 0 1-.3 1.8-.8 2.5-.5.7-1.2 1.1-2.1 1.3v.1c1 .1 1.9.5 2.5 1.3.7.8 1 1.7 1 2.8 0 1.5-.5 2.7-1.5 3.6-1 .9-2.3 1.3-3.9 1.3H10zm3-9.5h2.8c.8 0 1.5-.2 2-.7.5-.4.7-1 .7-1.8 0-.7-.2-1.3-.7-1.7-.5-.4-1.1-.6-1.9-.6H13v4.8zm0 7h3.2c.9 0 1.6-.2 2.1-.7.5-.5.8-1.1.8-1.9s-.3-1.5-.8-2c-.6-.5-1.3-.7-2.2-.7H13v5.3z" fill="white"/>
+                    <path d="M24 24.5c0-.8.3-1.6.8-2.2.6-.6 1.4-1.1 2.5-1.4l3-.9v-.5c0-.7-.2-1.2-.5-1.5-.4-.4-.9-.5-1.5-.5-.6 0-1 .1-1.4.4-.4.3-.6.7-.7 1.2l-2.3-.3c.2-1 .7-1.9 1.5-2.4.8-.6 1.8-.9 3-.9 1.4 0 2.4.4 3.2 1.1.7.7 1.1 1.7 1.1 3v4.2c0 .8.1 1.5.2 2h-2.3c-.1-.4-.2-.9-.2-1.4-.4.5-.9 1-1.5 1.2-.6.3-1.3.4-2 .4-1 0-1.7-.3-2.3-.8-.6-.6-.9-1.3-.9-2.2zm2.4-.2c0 .5.2.9.5 1.2.3.3.8.4 1.3.4.8 0 1.4-.3 1.9-.8.5-.5.7-1.1.7-1.9V22l-2.3.7c-.8.2-1.4.5-1.7.8-.3.3-.4.6-.4 1z" fill="white"/>
+                </svg>
+                <span>Business Support Services</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#uvod" class="nav__link">Úvod</a>
+                <a href="#sluzby" class="nav__link">Služby</a>
+                <a href="#o-nas" class="nav__link">O nás</a>
+                <a href="#kontakt" class="nav__link nav__link--cta">Kontakt</a>
+            </nav>
+            <button class="header__menu-btn" id="menuBtn" aria-label="Otvoriť menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="uvod">
+        <div class="container hero__inner">
+            <div class="hero__content fade-in">
+                <h1 class="hero__title">Spoľahlivé účtovníctvo<br>pre váš biznis</h1>
+                <p class="hero__text">Postaráme sa o vaše účtovníctvo, dane a mzdy, aby ste sa mohli sústrediť na to, čo robíte najlepšie - rast vášho podnikania.</p>
+                <div class="hero__actions">
+                    <a href="#kontakt" class="btn btn--primary">Kontaktujte nás</a>
+                    <a href="#sluzby" class="btn btn--outline">Naše služby</a>
+                </div>
+            </div>
+            <div class="hero__visual fade-in">
+                <div class="hero__card">
+                    <div class="hero__card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="24" fill="#ebf4ff"/>
+                            <path d="M16 32V16h4l4 10.5L28 16h4v16h-3V21l-3.5 9h-3L19 21v11h-3z" fill="#1a365d"/>
+                        </svg>
+                    </div>
+                    <div class="hero__card-rows">
+                        <div class="hero__card-row"></div>
+                        <div class="hero__card-row hero__card-row--short"></div>
+                        <div class="hero__card-row"></div>
+                        <div class="hero__card-row hero__card-row--medium"></div>
+                    </div>
+                </div>
+                <div class="hero__card hero__card--floating">
+                    <svg viewBox="0 0 24 24" fill="none" class="hero__check-icon">
+                        <circle cx="12" cy="12" r="12" fill="#48bb78"/>
+                        <path d="M7 12.5l3 3 7-7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Dane spracované</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container stats__inner">
+            <div class="stats__item fade-in">
+                <span class="stats__number">15+</span>
+                <span class="stats__label">rokov skúseností</span>
+            </div>
+            <div class="stats__item fade-in">
+                <span class="stats__number">200+</span>
+                <span class="stats__label">spokojných klientov</span>
+            </div>
+            <div class="stats__item fade-in">
+                <span class="stats__number">100%</span>
+                <span class="stats__label">spoľahlivosť</span>
+            </div>
+            <div class="stats__item fade-in">
+                <span class="stats__number">24h</span>
+                <span class="stats__label">rýchla odozva</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Služby -->
+    <section class="services" id="sluzby">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-header__title">Naše služby</h2>
+                <p class="section-header__text">Poskytujeme komplexné účtovnícke a poradenské služby pre podnikateľov, živnostníkov aj firmy.</p>
+            </div>
+            <div class="services__grid">
+                <div class="service-card fade-in">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 7V4a1 1 0 011-1h14a1 1 0 011 1v3M4 7h16M4 7l1 13a1 1 0 001 1h12a1 1 0 001-1l1-13"/>
+                            <path d="M9 11v4M15 11v4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Vedenie účtovníctva</h3>
+                    <p class="service-card__text">Kompletné jednoduché aj podvojné účtovníctvo. Vedenie účtovných kníh, evidencia dokladov a reporting.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="18" rx="2"/>
+                            <path d="M2 8h20M8 8v13"/>
+                            <path d="M12 12h4M12 16h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Daňové poradenstvo</h3>
+                    <p class="service-card__text">Optimalizácia daňového zaťaženia, príprava a podanie daňových priznaní pre fyzické aj právnické osoby.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M6 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/>
+                            <path d="M16 3a4 4 0 010 8"/>
+                            <path d="M21 21v-2a4 4 0 00-3-3.87"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Mzdová agenda</h3>
+                    <p class="service-card__text">Spracovanie miezd, výplatných pások, odvodov do poisťovní a komunikácia s úradmi.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+                            <rect x="9" y="3" width="6" height="4" rx="1"/>
+                            <path d="M9 14l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Spracovanie DPH</h3>
+                    <p class="service-card__text">Registrácia k DPH, vedenie záznamov, príprava a podanie daňových priznaní k DPH a kontrolných výkazov.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Založenie firmy / SZČO</h3>
+                    <p class="service-card__text">Pomoc pri zakladaní spoločností a živností, registrácia na daňovom úrade a v poisťovniach.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20V10"/>
+                            <path d="M18 20V4"/>
+                            <path d="M6 20v-4"/>
+                            <circle cx="12" cy="7" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-card__title">Ekonomické poradenstvo</h3>
+                    <p class="service-card__text">Finančné analýzy, plánovanie cash-flow, poradenstvo pri rozhodovaní a optimalizácii nákladov.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O nás -->
+    <section class="about" id="o-nas">
+        <div class="container about__inner">
+            <div class="about__image fade-in">
+                <div class="about__image-placeholder">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="2" y="2" width="20" height="20" rx="4"/>
+                        <circle cx="8.5" cy="8.5" r="2.5"/>
+                        <path d="M22 15l-5-5L5 22"/>
+                    </svg>
+                    <span>Vaša fotka tu</span>
+                </div>
+            </div>
+            <div class="about__content fade-in">
+                <h2 class="section-header__title">O nás</h2>
+                <p class="about__text">
+                    <strong>Business Support Services</strong> je účtovnícka firma s dlhoročnými skúsenosťami v oblasti účtovníctva, daní a poradenstva. Našim klientom poskytujeme profesionálny a individuálny prístup.
+                </p>
+                <p class="about__text">
+                    Veríme, že kvalitné účtovníctvo je základom úspešného podnikania. Preto sa neustále vzdelávame a sledujeme aktuálne zmeny v legislatíve, aby sme vám mohli poskytnúť tie najlepšie služby.
+                </p>
+                <div class="about__features">
+                    <div class="about__feature">
+                        <svg viewBox="0 0 24 24" fill="none" class="about__feature-icon">
+                            <circle cx="12" cy="12" r="10" stroke="#3182ce" stroke-width="1.5"/>
+                            <path d="M8 12l3 3 5-5" stroke="#3182ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Individuálny prístup ku každému klientovi</span>
+                    </div>
+                    <div class="about__feature">
+                        <svg viewBox="0 0 24 24" fill="none" class="about__feature-icon">
+                            <circle cx="12" cy="12" r="10" stroke="#3182ce" stroke-width="1.5"/>
+                            <path d="M8 12l3 3 5-5" stroke="#3182ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Aktuálne znalosti legislatívy</span>
+                    </div>
+                    <div class="about__feature">
+                        <svg viewBox="0 0 24 24" fill="none" class="about__feature-icon">
+                            <circle cx="12" cy="12" r="10" stroke="#3182ce" stroke-width="1.5"/>
+                            <path d="M8 12l3 3 5-5" stroke="#3182ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Transparentné ceny bez skrytých poplatkov</span>
+                    </div>
+                    <div class="about__feature">
+                        <svg viewBox="0 0 24 24" fill="none" class="about__feature-icon">
+                            <circle cx="12" cy="12" r="10" stroke="#3182ce" stroke-width="1.5"/>
+                            <path d="M8 12l3 3 5-5" stroke="#3182ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Dlhoročné skúsenosti v odbore</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-header__title">Kontaktujte nás</h2>
+                <p class="section-header__text">Máte otázky alebo záujem o naše služby? Neváhajte nás kontaktovať.</p>
+            </div>
+            <div class="contact__inner">
+                <div class="contact__info fade-in">
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Telefón</h4>
+                            <p>+421 XXX XXX XXX</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                <path d="M22 4l-10 8L2 4"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@businesssupport.sk</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Adresa</h4>
+                            <p>Hlavná ulica 1<br>010 01 Mesto, Slovensko</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <div class="contact__info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Pracovná doba</h4>
+                            <p>Po - Pi: 8:00 - 16:30<br>So - Ne: Zatvorené</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact__form fade-in" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Meno a priezvisko</label>
+                        <input type="text" id="name" name="name" required placeholder="Ján Novák">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="jan@priklad.sk">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefón (voliteľné)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+421 XXX XXX XXX">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Správa</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Napíšte nám vašu otázku alebo požiadavku..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">Odoslať správu</button>
+                    <p class="contact__form-note">Odpovieme vám do 24 hodín.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <span class="footer__logo">Business Support Services</span>
+                <p class="footer__desc">Profesionálne účtovnícke služby pre váš biznis.</p>
+            </div>
+            <div class="footer__links">
+                <h4>Navigácia</h4>
+                <a href="#uvod">Úvod</a>
+                <a href="#sluzby">Služby</a>
+                <a href="#o-nas">O nás</a>
+                <a href="#kontakt">Kontakt</a>
+            </div>
+            <div class="footer__links">
+                <h4>Služby</h4>
+                <a href="#sluzby">Účtovníctvo</a>
+                <a href="#sluzby">Daňové poradenstvo</a>
+                <a href="#sluzby">Mzdová agenda</a>
+                <a href="#sluzby">Spracovanie DPH</a>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <p>&copy; 2026 Business Support Services. Všetky práva vyhradené.</p>
+            <a href="#uvod" class="footer__top-btn" aria-label="Späť nahor">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 15l-6-6-6 6"/>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
